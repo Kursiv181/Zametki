@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zametki", "Zametki\Zametki.csproj", "{C05BE905-AC4F-49B1-A6A1-E461579CE532}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C05BE905-AC4F-49B1-A6A1-E461579CE532}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C05BE905-AC4F-49B1-A6A1-E461579CE532}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C05BE905-AC4F-49B1-A6A1-E461579CE532}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C05BE905-AC4F-49B1-A6A1-E461579CE532}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E589FCE2-6B3F-4345-831F-82D929D27947}
+	EndGlobalSection
+EndGlobal

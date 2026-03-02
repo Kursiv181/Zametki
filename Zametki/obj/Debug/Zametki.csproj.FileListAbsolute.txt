@@ -1,0 +1,14 @@
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\bin\Debug\Zametki.exe.config
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\bin\Debug\Zametki.exe
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\bin\Debug\Zametki.pdb
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\Zametki.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\MainWindow.baml
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\MainWindow.g.cs
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\App.g.cs
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\Zametki_MarkupCompile.cache
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\Zametki.g.resources
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\Zametki.Properties.Resources.resources
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\Zametki.csproj.GenerateResource.cache
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\Zametki.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\Zametki.exe
+C:\Users\Пользователь\Desktop\Игнатенко Рычков Практичские\Zametki\Zametki\obj\Debug\Zametki.pdb
